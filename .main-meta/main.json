@@ -4,13 +4,13 @@
    "content":{
       "metaDataVersion":"1.0.0",
       "name":"com.microchip.matlab.project.matlab-mchv230vac1.5kw-33ak128mc106-pmsm-foc-pll-pfc",
-      "version":"x.x.x",
-      "displayName":"xxxxxxxxxxxxxxx",
-      "projectName":"matlab-mchv230vac1.5kw-33ak128mc106-pmsm-foc-pll-pfc",
-      "shortDescription":"xxxxxxxxxxxxxxx",
+      "version":"1.0.0",
+      "displayName":"MATLAB-Simulink model for Sensorless FOC of PMSM using PLL estimator integrated with Power Factor Correction",
+      "projectName":"matlab-mchv230vac1.5kw-33ak128mc106-pfc",
+      "shortDescription":"MATLAB-Simulink model for Sensorless FOC of PMSM using PLL estimator integrated with Power Factor Correction using MCHV-230VAC-1.5kW Development Board and dsPIC33AK128MC106 MC DIM",
       "simulationTool":{
          "name":"MATLAB/Simulink",
-         "semverRange":">=2022"
+         "semverRange":">=2025"
       },
 	  "addonPackages":[
 				"MATLAB add on packages",
@@ -18,15 +18,16 @@
 				"MPLAB Device blocks for Simulink",
 				"Motor Control Blockset",
 				"Embedded Coder",
-				"Fixed-Point Designer"
+				"Fixed-Point Designer",
+            "Stateflow"
       ],
       "compiler":{
-         "name":"XC16",
-         "semverRange":"^2.0.0"
+         "name":"XC-DSC",
+         "semverRange":"^3.31"
       },
       "dfp":{
-         "name":"xxxxxxxxxxxxxxx",
-         "semverRange":">=x.x.x"
+         "name":"dsPIC33AK-MC_DFP",
+         "semverRange":">=1.4.172"
       },
       "device":{
          "metaDataVersion":"1.0.0",
@@ -34,13 +35,25 @@
          "content":{
             "metaDataVersion":"1.0.0",
             "category":"com.microchip.device",
-            "name":"xxxxxxxxxxxxxxx",
+            "name":"dsPIC33AK128MC106",
             "versionRange":"*"
          }
       },
       "keywords":[
-        "GPIO",
-		"UART"
+         "GPIO",
+		   "UART",
+         "ADC",
+         "PWM",
+         "OPAMP",
+         "Motor Control",
+         "PMSM",
+         "Sensorless Control",
+         "PLL Estimator",
+         "FOC",
+         "PFC",
+         "Boost Converter",
+         "dsPIC",
+         "MATLAB"
       ]
    }
 }
