@@ -6,7 +6,7 @@
       "name":"com.microchip.matlab.project.matlab-mchv230vac1.5kw-33ak128mc106-pmsm-foc-pll-pfc",
       "version":"1.0.0",
       "displayName":"MATLAB-Simulink model for Sensorless FOC of PMSM using PLL estimator integrated with Power Factor Correction",
-      "projectName":"matlab-mchv230vac1.5kw-33ak128mc106-pfc",
+      "projectName":"matlab-mchv230vac1.5kw-33ak128mc106-pmsm-foc-pll-pfc",
       "shortDescription":"MATLAB-Simulink model for Sensorless FOC of PMSM using PLL estimator integrated with Power Factor Correction using MCHV-230VAC-1.5kW Development Board and dsPIC33AK128MC106 MC DIM",
       "simulationTool":{
          "name":"MATLAB/Simulink",
